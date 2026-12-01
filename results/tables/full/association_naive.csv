@@ -1,0 +1,21 @@
+items,support
+High total spending,0.26
+High revolving balance,0.23066666666666666
+High risk score,0.23666666666666666
+High rewards balance,0.136
+Frequent website logins,0.234
+Frequent email opens,0.16133333333333333
+High total spending + High revolving balance,0.054
+High total spending + High risk score,0.051333333333333335
+High total spending + High rewards balance,0.051333333333333335
+High total spending + Frequent website logins,0.051333333333333335
+High total spending + Frequent email opens,0.04733333333333333
+High revolving balance + High risk score,0.12533333333333332
+High revolving balance + Frequent website logins,0.03866666666666667
+High revolving balance + Frequent email opens,0.054
+High risk score + Frequent website logins,0.04933333333333333
+High risk score + Frequent email opens,0.05266666666666667
+High rewards balance + Frequent email opens,0.025333333333333333
+Frequent website logins + Frequent email opens,0.04733333333333333
+High total spending + High revolving balance + High risk score,0.028
+High revolving balance + High risk score + Frequent email opens,0.029333333333333333

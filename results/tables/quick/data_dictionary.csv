@@ -1,0 +1,26 @@
+feature,description,role
+id,Record identifier,identifier
+f1,Average Revolve Balance in last 12 months,predictor
+f2,Cancellation Calls in last 12 months,predictor
+f3,Cancellation Calls due to Collection,predictor
+f4,Rewards Points Balance,predictor
+f5,Total Spend in last 12 months,predictor
+f6,Airlines Spend in 12 months,predictor
+f7,Other Spend in 12 months,predictor
+f8,Entertainment Spend in 12 months,predictor
+f9,Lodging Spend in 12 months,predictor
+f10,Dining Spend in 12 months,predictor
+f11,Average Risk Score in 12 months,predictor
+f12,Login Counts to website,predictor
+f13,Lounge Access Count,predictor
+f14,Credits used in airlines,predictor
+f15,Cab benefits usage,predictor
+f16,Entertainment Credit Used Amount,predictor
+f17,Total Lend Line Amount,predictor
+f18,Total Consumer Lend Line Amount,predictor
+f19,Number of Supplementary Accounts,predictor
+f20,Count of Active Charge Cards,predictor
+f21,Rewards points redeemed in 12 months,predictor
+f22,Emails opened in last 6 months,predictor
+f23,Emails clicked in last 6 months,predictor
+rank,Observed reference-population rank,target

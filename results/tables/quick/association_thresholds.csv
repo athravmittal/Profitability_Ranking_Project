@@ -1,0 +1,11 @@
+feature,item,strictly_greater_than
+f5,High total spending,4916.83310025
+f1,High revolving balance,2433.329508
+f11,High risk score,0.0127058
+f4,High rewards balance,150357.725
+f12,Frequent website logins,42.0
+f22,Frequent email opens,7.0
+f6,High airline spending,12865.823075
+f17,High lending limit,34650.0
+f13,Lounge access present,0.0
+f2,Cancellation activity present,0.0

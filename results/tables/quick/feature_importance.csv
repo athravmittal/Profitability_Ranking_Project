@@ -1,0 +1,261 @@
+task,model,configuration,measure,feature,importance,fit_rows
+regression,Random Forest,original,impurity,f1,0.11724814268825155,2200
+regression,Random Forest,original,impurity,f2,0.13156171504846526,2200
+regression,Random Forest,original,impurity,f3,0.16713491935850866,2200
+regression,Random Forest,original,impurity,f4,0.032451065663638534,2200
+regression,Random Forest,original,impurity,f5,0.04328561497415884,2200
+regression,Random Forest,original,impurity,f6,0.023519734459648684,2200
+regression,Random Forest,original,impurity,f7,0.02227789773724528,2200
+regression,Random Forest,original,impurity,f8,0.02893658486206362,2200
+regression,Random Forest,original,impurity,f9,0.04011446075450313,2200
+regression,Random Forest,original,impurity,f10,0.022798666644210874,2200
+regression,Random Forest,original,impurity,f11,0.1464689342607313,2200
+regression,Random Forest,original,impurity,f12,0.014268349745388981,2200
+regression,Random Forest,original,impurity,f13,0.014882548013908441,2200
+regression,Random Forest,original,impurity,f14,0.04817775762084817,2200
+regression,Random Forest,original,impurity,f15,0.029747266629323824,2200
+regression,Random Forest,original,impurity,f16,0.051112179906290404,2200
+regression,Random Forest,original,impurity,f17,0.006201458781045133,2200
+regression,Random Forest,original,impurity,f18,0.005098762105851493,2200
+regression,Random Forest,original,impurity,f19,0.010207985179288198,2200
+regression,Random Forest,original,impurity,f20,0.0035174824667738437,2200
+regression,Random Forest,original,impurity,f21,0.013973938993097124,2200
+regression,Random Forest,original,impurity,f22,0.010620123129640002,2200
+regression,Random Forest,original,impurity,f23,0.016394410977118478,2200
+regression,XGBoost,original,gain,f1,0.03843756020069122,2200
+regression,XGBoost,original,gain,f2,0.19550712406635284,2200
+regression,XGBoost,original,gain,f3,0.35594144463539124,2200
+regression,XGBoost,original,gain,f4,0.013648859225213528,2200
+regression,XGBoost,original,gain,f5,0.014653007499873638,2200
+regression,XGBoost,original,gain,f6,0.016872050240635872,2200
+regression,XGBoost,original,gain,f7,0.011638959869742393,2200
+regression,XGBoost,original,gain,f8,0.027149222791194916,2200
+regression,XGBoost,original,gain,f9,0.019480258226394653,2200
+regression,XGBoost,original,gain,f10,0.01590966247022152,2200
+regression,XGBoost,original,gain,f11,0.04560762643814087,2200
+regression,XGBoost,original,gain,f12,0.00766725605353713,2200
+regression,XGBoost,original,gain,f13,0.017177607864141464,2200
+regression,XGBoost,original,gain,f14,0.037234142422676086,2200
+regression,XGBoost,original,gain,f15,0.02053098939359188,2200
+regression,XGBoost,original,gain,f16,0.013565660454332829,2200
+regression,XGBoost,original,gain,f17,0.0062285494059324265,2200
+regression,XGBoost,original,gain,f18,0.008425288833677769,2200
+regression,XGBoost,original,gain,f19,0.01970687508583069,2200
+regression,XGBoost,original,gain,f20,0.006948028691112995,2200
+regression,XGBoost,original,gain,f21,0.018471673130989075,2200
+regression,XGBoost,original,gain,f22,0.008143291808664799,2200
+regression,XGBoost,original,gain,f23,0.08105478435754776,2200
+regression,XGBoost,engineered,gain,f1,0.030319033190608025,2200
+regression,XGBoost,engineered,gain,f2,0.1734485924243927,2200
+regression,XGBoost,engineered,gain,f3,0.2797197997570038,2200
+regression,XGBoost,engineered,gain,f4,0.012346182018518448,2200
+regression,XGBoost,engineered,gain,f5,0.005348168779164553,2200
+regression,XGBoost,engineered,gain,f6,0.014232148416340351,2200
+regression,XGBoost,engineered,gain,f7,0.004348702263087034,2200
+regression,XGBoost,engineered,gain,f8,0.018934402614831924,2200
+regression,XGBoost,engineered,gain,f9,0.029077401384711266,2200
+regression,XGBoost,engineered,gain,f10,0.012831684201955795,2200
+regression,XGBoost,engineered,gain,f11,0.047681838274002075,2200
+regression,XGBoost,engineered,gain,f12,0.004920870531350374,2200
+regression,XGBoost,engineered,gain,f13,0.015806026756763458,2200
+regression,XGBoost,engineered,gain,f14,0.03511619567871094,2200
+regression,XGBoost,engineered,gain,f15,0.017417125403881073,2200
+regression,XGBoost,engineered,gain,f16,0.012141096405684948,2200
+regression,XGBoost,engineered,gain,f17,0.0036199179012328386,2200
+regression,XGBoost,engineered,gain,f18,0.0068196263164281845,2200
+regression,XGBoost,engineered,gain,f19,0.021450292319059372,2200
+regression,XGBoost,engineered,gain,f20,0.004948535468429327,2200
+regression,XGBoost,engineered,gain,f21,0.01634274050593376,2200
+regression,XGBoost,engineered,gain,f22,0.004281754605472088,2200
+regression,XGBoost,engineered,gain,f23,0.05468589439988136,2200
+regression,XGBoost,engineered,gain,revolving_to_lending_ratio,0.008760251104831696,2200
+regression,XGBoost,engineered,gain,airline_spending_ratio,0.004817858804017305,2200
+regression,XGBoost,engineered,gain,other_spending_ratio,0.007456247694790363,2200
+regression,XGBoost,engineered,gain,entertainment_spending_ratio,0.020318761467933655,2200
+regression,XGBoost,engineered,gain,lodging_spending_ratio,0.00298715615645051,2200
+regression,XGBoost,engineered,gain,dining_spending_ratio,0.003983214497566223,2200
+regression,XGBoost,engineered,gain,spending_per_active_card,0.018977951258420944,2200
+regression,XGBoost,engineered,gain,redeemed_to_reward_balance_ratio,0.0064782025292515755,2200
+regression,XGBoost,engineered,gain,email_click_to_open_ratio,0.04886636510491371,2200
+regression,XGBoost,engineered,gain,collection_to_cancellation_ratio,0.0,2200
+regression,XGBoost,engineered,gain,consumer_lending_ratio,0.0038490639999508858,2200
+regression,XGBoost,engineered,gain,supplementary_accounts_per_card,0.003243443090468645,2200
+regression,XGBoost,engineered,gain,logins_per_active_card,0.007994704879820347,2200
+regression,XGBoost,engineered,gain,total_categorized_spending,0.025095738470554352,2200
+regression,XGBoost,engineered,gain,spending_difference,0.011332926340401173,2200
+regression,Ridge,original,standardized_coefficient,f1,-42634.42509091198,2200
+regression,Ridge,original,standardized_coefficient,f2,44895.00949533426,2200
+regression,Ridge,original,standardized_coefficient,f3,56344.87626888094,2200
+regression,Ridge,original,standardized_coefficient,f4,6935.221679161053,2200
+regression,Ridge,original,standardized_coefficient,f5,-5854.328501146675,2200
+regression,Ridge,original,standardized_coefficient,f6,-12799.109658251893,2200
+regression,Ridge,original,standardized_coefficient,f7,-11427.410795841659,2200
+regression,Ridge,original,standardized_coefficient,f8,-14128.570762849178,2200
+regression,Ridge,original,standardized_coefficient,f9,-12274.289587286186,2200
+regression,Ridge,original,standardized_coefficient,f10,-4718.075251191711,2200
+regression,Ridge,original,standardized_coefficient,f11,51358.744197439846,2200
+regression,Ridge,original,standardized_coefficient,f12,-2550.824743829738,2200
+regression,Ridge,original,standardized_coefficient,f13,9689.10410906455,2200
+regression,Ridge,original,standardized_coefficient,f14,22645.552611677234,2200
+regression,Ridge,original,standardized_coefficient,f15,19826.91404981111,2200
+regression,Ridge,original,standardized_coefficient,f16,-7204.073736631384,2200
+regression,Ridge,original,standardized_coefficient,f17,478.5599324557362,2200
+regression,Ridge,original,standardized_coefficient,f18,8931.173388706058,2200
+regression,Ridge,original,standardized_coefficient,f19,-2843.8027576479817,2200
+regression,Ridge,original,standardized_coefficient,f20,3803.173945036424,2200
+regression,Ridge,original,standardized_coefficient,f21,9793.924254866883,2200
+regression,Ridge,original,standardized_coefficient,f22,-2153.0841342409485,2200
+regression,Ridge,original,standardized_coefficient,f23,-23598.867589514077,2200
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f1,0.2457751295934121,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f2,0.2682758764647491,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f3,0.19154849783490513,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f4,0.06264074443315348,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f5,0.093163881519492,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f6,0.0416863641855969,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f7,0.03717828079219021,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f8,0.03669318390414289,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f9,0.03380106820645753,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f10,0.03477833962312238,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f11,0.3764121494459351,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f12,0.03394702117384696,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f13,0.06492064520561473,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f14,0.10705811068188313,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f15,0.03882874804146378,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f16,0.02607216936844962,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f17,0.006985879200736418,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f18,0.0017185722807430137,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f19,0.025989474647295507,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f20,0.00352604788217011,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f21,0.03326453326743106,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f22,0.013892724461359066,4000
+regression,Histogram Gradient Boosting,engineered_indicators,validation_permutation,f23,0.1845700132475295,4000
+classification,Random Forest,original,impurity,f1,0.08826663257588206,2200
+classification,Random Forest,original,impurity,f2,0.03928355701310433,2200
+classification,Random Forest,original,impurity,f3,0.06062905662571031,2200
+classification,Random Forest,original,impurity,f4,0.031012551658023992,2200
+classification,Random Forest,original,impurity,f5,0.060915529179118875,2200
+classification,Random Forest,original,impurity,f6,0.05519133089506605,2200
+classification,Random Forest,original,impurity,f7,0.0675059645716777,2200
+classification,Random Forest,original,impurity,f8,0.05065438633524808,2200
+classification,Random Forest,original,impurity,f9,0.06560545398722233,2200
+classification,Random Forest,original,impurity,f10,0.050157532632891674,2200
+classification,Random Forest,original,impurity,f11,0.11670559698035773,2200
+classification,Random Forest,original,impurity,f12,0.03746791286343672,2200
+classification,Random Forest,original,impurity,f13,0.014900894009654006,2200
+classification,Random Forest,original,impurity,f14,0.05109334604760111,2200
+classification,Random Forest,original,impurity,f15,0.03896022838190959,2200
+classification,Random Forest,original,impurity,f16,0.061926771921936984,2200
+classification,Random Forest,original,impurity,f17,0.01718300848946182,2200
+classification,Random Forest,original,impurity,f18,0.01613256111815339,2200
+classification,Random Forest,original,impurity,f19,0.015010240338820986,2200
+classification,Random Forest,original,impurity,f20,0.005064767404936394,2200
+classification,Random Forest,original,impurity,f21,0.025370879887781868,2200
+classification,Random Forest,original,impurity,f22,0.02627806749212872,2200
+classification,Random Forest,original,impurity,f23,0.00468372958987514,2200
+classification,XGBoost,original,gain,f1,0.051421117037534714,2200
+classification,XGBoost,original,gain,f2,0.10718601197004318,2200
+classification,XGBoost,original,gain,f3,0.14755041897296906,2200
+classification,XGBoost,original,gain,f4,0.03015228733420372,2200
+classification,XGBoost,original,gain,f5,0.029255395755171776,2200
+classification,XGBoost,original,gain,f6,0.03259709104895592,2200
+classification,XGBoost,original,gain,f7,0.0376661978662014,2200
+classification,XGBoost,original,gain,f8,0.037545591592788696,2200
+classification,XGBoost,original,gain,f9,0.048062849789857864,2200
+classification,XGBoost,original,gain,f10,0.03019225411117077,2200
+classification,XGBoost,original,gain,f11,0.05282586067914963,2200
+classification,XGBoost,original,gain,f12,0.0222186166793108,2200
+classification,XGBoost,original,gain,f13,0.03350604698061943,2200
+classification,XGBoost,original,gain,f14,0.04833009093999863,2200
+classification,XGBoost,original,gain,f15,0.034120842814445496,2200
+classification,XGBoost,original,gain,f16,0.052159372717142105,2200
+classification,XGBoost,original,gain,f17,0.023988770321011543,2200
+classification,XGBoost,original,gain,f18,0.025476427748799324,2200
+classification,XGBoost,original,gain,f19,0.0253494530916214,2200
+classification,XGBoost,original,gain,f20,0.025152862071990967,2200
+classification,XGBoost,original,gain,f21,0.03486449271440506,2200
+classification,XGBoost,original,gain,f22,0.02244850993156433,2200
+classification,XGBoost,original,gain,f23,0.047929391264915466,2200
+classification,XGBoost,engineered,gain,f1,0.03830435499548912,2200
+classification,XGBoost,engineered,gain,f2,0.06747034192085266,2200
+classification,XGBoost,engineered,gain,f3,0.12069227546453476,2200
+classification,XGBoost,engineered,gain,f4,0.020021861419081688,2200
+classification,XGBoost,engineered,gain,f5,0.018926437944173813,2200
+classification,XGBoost,engineered,gain,f6,0.02029813826084137,2200
+classification,XGBoost,engineered,gain,f7,0.01680639199912548,2200
+classification,XGBoost,engineered,gain,f8,0.02555704675614834,2200
+classification,XGBoost,engineered,gain,f9,0.027405545115470886,2200
+classification,XGBoost,engineered,gain,f10,0.018292652443051338,2200
+classification,XGBoost,engineered,gain,f11,0.036854274570941925,2200
+classification,XGBoost,engineered,gain,f12,0.013860965147614479,2200
+classification,XGBoost,engineered,gain,f13,0.026311812922358513,2200
+classification,XGBoost,engineered,gain,f14,0.03837602958083153,2200
+classification,XGBoost,engineered,gain,f15,0.022866863757371902,2200
+classification,XGBoost,engineered,gain,f16,0.03606738895177841,2200
+classification,XGBoost,engineered,gain,f17,0.017601532861590385,2200
+classification,XGBoost,engineered,gain,f18,0.017135895788669586,2200
+classification,XGBoost,engineered,gain,f19,0.021921567618846893,2200
+classification,XGBoost,engineered,gain,f20,0.020914755761623383,2200
+classification,XGBoost,engineered,gain,f21,0.022382546216249466,2200
+classification,XGBoost,engineered,gain,f22,0.014606961980462074,2200
+classification,XGBoost,engineered,gain,f23,0.02800591289997101,2200
+classification,XGBoost,engineered,gain,revolving_to_lending_ratio,0.01693020761013031,2200
+classification,XGBoost,engineered,gain,airline_spending_ratio,0.01892862655222416,2200
+classification,XGBoost,engineered,gain,other_spending_ratio,0.017537042498588562,2200
+classification,XGBoost,engineered,gain,entertainment_spending_ratio,0.015591580420732498,2200
+classification,XGBoost,engineered,gain,lodging_spending_ratio,0.023463035002350807,2200
+classification,XGBoost,engineered,gain,dining_spending_ratio,0.016712602227926254,2200
+classification,XGBoost,engineered,gain,spending_per_active_card,0.02097400464117527,2200
+classification,XGBoost,engineered,gain,redeemed_to_reward_balance_ratio,0.026661789044737816,2200
+classification,XGBoost,engineered,gain,email_click_to_open_ratio,0.03829724341630936,2200
+classification,XGBoost,engineered,gain,collection_to_cancellation_ratio,0.0,2200
+classification,XGBoost,engineered,gain,consumer_lending_ratio,0.01322809886187315,2200
+classification,XGBoost,engineered,gain,supplementary_accounts_per_card,0.014378051273524761,2200
+classification,XGBoost,engineered,gain,logins_per_active_card,0.015816299244761467,2200
+classification,XGBoost,engineered,gain,total_categorized_spending,0.03762682154774666,2200
+classification,XGBoost,engineered,gain,spending_difference,0.03317316994071007,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f1,0.9456008613484632,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f2,0.614198160177206,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f3,1.0516184565469975,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f4,0.17671915189828885,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f5,0.18036890937452063,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f6,0.3136915032642082,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f7,0.19166832175632637,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f8,0.3631267870377112,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f9,0.36923468219329175,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f10,0.08362305253701112,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f11,1.2389889466223356,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f12,0.04395495908325037,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f13,0.21520401397897806,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f14,0.44049429690267916,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f15,0.3008664576829958,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f16,0.027763200040520436,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f17,0.16293648069292738,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f18,0.2572223184437228,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f19,0.07586629560103768,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f20,0.07161948032983978,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f21,0.2698551848221563,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f22,0.05358982175108321,2200
+classification,Logistic Regression,original,mean_abs_standardized_coefficient,f23,0.710208929921399,2200
+classification,Histogram Gradient Boosting,original,validation_permutation,f1,0.10799999999999994,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f2,0.10755555555555556,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f3,0.04155555555555553,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f4,0.033999999999999996,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f5,0.07777777777777777,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f6,0.027555555555555555,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f7,0.021777777777777785,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f8,0.031999999999999994,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f9,0.03200000000000003,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f10,0.00799999999999997,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f11,0.10399999999999998,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f12,0.024222222222222218,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f13,0.02999999999999999,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f14,0.07466666666666666,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f15,0.02844444444444442,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f16,0.030222222222222223,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f17,0.009777777777777738,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f18,0.0031111111111111014,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f19,0.0013333333333332975,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f20,0.002666666666666632,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f21,0.031999999999999994,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f22,0.006666666666666636,4000
+classification,Histogram Gradient Boosting,original,validation_permutation,f23,0.08,4000

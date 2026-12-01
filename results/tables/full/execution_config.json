@@ -1,0 +1,16 @@
+{
+  "mode": "full",
+  "ram_gib": 16.0,
+  "cpu_cores": 10,
+  "workers": 4,
+  "imputation_rows": 9000,
+  "comparison_rows": 50000,
+  "engineering_rows": 24000,
+  "selection_rows": 16000,
+  "tuning_rows": 16000,
+  "confirmation_rows": 40000,
+  "scaleup_rows": 100000,
+  "final_train_limit": null,
+  "tuning_iterations": 10,
+  "reference_size": 2200
+}

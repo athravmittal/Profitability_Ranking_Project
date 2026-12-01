@@ -1,0 +1,16 @@
+{
+  "mode": "quick",
+  "ram_gib": 16.0,
+  "cpu_cores": 10,
+  "workers": 4,
+  "imputation_rows": 2400,
+  "comparison_rows": 4500,
+  "engineering_rows": 3500,
+  "selection_rows": 3000,
+  "tuning_rows": 3300,
+  "confirmation_rows": 4000,
+  "scaleup_rows": 0,
+  "final_train_limit": 16000,
+  "tuning_iterations": 2,
+  "reference_size": 2000
+}

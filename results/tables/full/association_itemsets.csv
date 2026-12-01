@@ -1,0 +1,48 @@
+support,itemsets
+0.2620133333333333,Lounge access present
+0.25032,High revolving balance
+0.24844,High risk score
+0.24564,High total spending
+0.23053333333333334,Frequent website logins
+0.19054666666666667,High airline spending
+0.17404,Cancellation activity present
+0.16689333333333334,Frequent email opens
+0.13957333333333333,High revolving balance + High risk score
+0.12146666666666667,High rewards balance
+0.10185333333333334,High lending limit
+0.08454666666666667,High airline spending + Lounge access present
+0.07585333333333333,Frequent website logins + Lounge access present
+0.07164,High total spending + Lounge access present
+0.060906666666666665,High airline spending + High total spending
+0.06056,Frequent email opens + High risk score
+0.05948,High revolving balance + High total spending
+0.05669333333333333,Frequent email opens + Frequent website logins
+0.055266666666666665,High revolving balance + Lounge access present
+0.053413333333333333,Frequent website logins + High risk score
+0.0526,Cancellation activity present + Frequent website logins
+0.052386666666666665,Frequent email opens + High revolving balance
+0.0506,High risk score + High total spending
+0.05042666666666667,High airline spending + High rewards balance
+0.04856,Frequent website logins + High airline spending
+0.04856,Frequent website logins + High total spending
+0.04832,Frequent email opens + High total spending
+0.044693333333333335,Frequent website logins + High revolving balance
+0.04466666666666667,High airline spending + High revolving balance
+0.04342666666666667,High rewards balance + High total spending
+0.04226666666666667,Frequent email opens + Lounge access present
+0.04157333333333333,Cancellation activity present + High total spending
+0.03813333333333333,Frequent website logins + High lending limit
+0.038106666666666664,Frequent email opens + High lending limit
+0.03645333333333333,High lending limit + High total spending
+0.03557333333333333,High risk score + Lounge access present
+0.03357333333333333,High rewards balance + Lounge access present
+0.03284,Cancellation activity present + Lounge access present
+0.0328,Frequent email opens + High revolving balance + High risk score
+0.03169333333333333,Frequent email opens + High airline spending
+0.029986666666666665,High lending limit + Lounge access present
+0.028573333333333333,High revolving balance + High risk score + High total spending
+0.02656,High airline spending + High total spending + Lounge access present
+0.026093333333333333,Frequent email opens + High rewards balance
+0.025746666666666668,Frequent website logins + High revolving balance + High risk score
+0.02536,Cancellation activity present + Frequent email opens
+0.02504,Frequent website logins + High airline spending + Lounge access present
